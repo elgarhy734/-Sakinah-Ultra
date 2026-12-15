@@ -1,0 +1,19 @@
+{
+  "name": "sakinah-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sakinah prayer and adhkar application",
+  "scripts": {
+    "build": "echo Static web app - no bundler required",
+    "cap:add:android": "cap add android",
+    "cap:sync": "cap sync android",
+    "cap:open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
+  }
+}
